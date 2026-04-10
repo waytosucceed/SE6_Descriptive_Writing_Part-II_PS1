@@ -1,0 +1,76 @@
+{
+  "heading": "SE6_Descriptive Writing Part-II(MCQs)",
+  "topics": [
+    {
+      "heading": "Descriptive Writing Part-II(MCQs)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following sentence using the correct option:<br><b><i>Even after many years, the teacher’s encouraging words left an __________ impression on the student’s mind.</i></b>"
+    ],
+    "options": [
+      {"text": "Impediment"},
+      {"text": "Perusing"},
+      {"text": "Indelible"},
+      {"text": "Each one teach one"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word “Impediment”?"
+    ],
+    "options": [
+      {"text": "Something that leaves a permanent mark"},
+      {"text": "Something that prevents progress or creates difficulty"},
+      {"text": "The act of carefully reading something"},
+      {"text": "Teaching someone who already knows everything"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the following sentence using the correct option:<br><b><i>The historian spent hours __________ ancient documents in the archive to understand the events more clearly.</i></b>"
+    ],
+    "options": [
+      {"text": "Perusing"},
+      {"text": "Impediment"},
+      {"text": "Teach an old dog new tricks"},
+      {"text": "Indelible"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What does the proverb “Teach an old dog new tricks” mean?"
+    ],
+    "options": [
+      {"text": "It is difficult to change someone’s habits once they are older."},
+      {"text": "Everyone should share knowledge with others."},
+      {"text": "Reading carefully helps people learn new information."},
+      {"text": "Some memories last forever."}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the following sentence using the correct option:<br><b><i>The literacy programme encourages students who learn to read to help others in their community, following the principle of __________.</i></b>"
+    ],
+    "options": [
+      {"text": "Teach an old dog new tricks"},
+      {"text": "Each one teach one"},
+      {"text": "Perusing"},
+      {"text": "Impediment"}
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
